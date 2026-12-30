@@ -1,0 +1,317 @@
+Pay Date,Emp No,Employee,Element,Ref,Description,Amount
+30/01/2026,CM008,"Doyle, Megan",Commission,CM-0987,Northgate Energy Upfront,148.32
+31/03/2026,CM005,"Kowalski, Ben",Commission,CM-1002,Kestrel Gas & Power Upfront,181.60
+31/03/2026,CM006,"Evans, Chloe",Commission,CM-1008,Kestrel Gas & Power Upfront,£156.98
+31/03/2026,CM001,"Okafor, Sam",Commission,CM-1007,Kestrel Gas & Power Upfront,£315.70
+31/03/2026,CM003,"Baines, Tom",Commission,CM-1006,Kestrel Gas & Power Upfront,253.00
+30/04/2026,CM004,"Rahman, Aisha",Commission,CM-1012,Northgate Energy Upfront,5.97
+30/04/2026,CM004,"Rahman, Aisha",Commission,CM-1029,Northgate Energy Upfront,68.00
+30/04/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 1/24,30.84
+30/04/2026,CM006,"Evans, Chloe",Commission,CM-1009,Kestrel Gas & Power Upfront,185.25
+30/04/2026,CM006,"Evans, Chloe",Commission,CM-1031,Northgate Energy Upfront,119.70
+30/04/2026,CM002,"Hart, Lucy",Commission,CM-1014,Kestrel Gas & Power Upfront,696.60
+30/04/2026,CM002,"Hart, Lucy",Commission,CM-1021,Kestrel Gas & Power Upfront,151.13
+30/04/2026,CM002,"Hart, Lucy",Commission,CM-1033,Northgate Energy Upfront,42.35
+30/04/2026,CM008,"Doyle, Megan",Commission,CM-1016,Kestrel Gas & Power Upfront,456.00
+30/04/2026,CM007,"Patel, Ryan",Commission,CM-1015,Kestrel Gas & Power Upfront,463.05
+30/04/2026,CM007,"Patel, Ryan",Commission,CM-1020,Northgate Energy Upfront,175.50
+30/04/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 1/12,15.14
+30/04/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 1/24,31.86
+30/04/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 1/24,8.78
+29/05/2026,CM004,"Rahman, Aisha",Commission,CM-1048,Kestrel Gas & Power Upfront,£191.40
+29/05/2026,CM005,"Kowalski, Ben",Commission,CM-1005,Kestrel Gas & Power Upfront,118.80
+29/05/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 1/12,31.73
+29/05/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 1/36,10.40
+29/05/2026,CM005,"Kowalski, Ben",Commission,CM-1022,Kestrel Gas & Power Upfront,785.85
+29/05/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 2/24,£30.84
+29/05/2026,CM006,"Evans, Chloe",Commission,CM-1044,Northgate Energy Upfront,434.35
+29/05/2026,CM002,"Hart, Lucy",Commission,CM-1004,Brightwater Power Instalment 1/24,8.16
+29/05/2026,CM002,"Hart, Lucy",Commission,CM-1023,Kestrel Gas & Power Upfront,214.80
+29/05/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 1/36,7.88
+29/05/2026,CM008,"Doyle, Megan",Commission,CM-1043,Kestrel Gas & Power Upfront,400.00
+29/05/2026,CM008,"Doyle, Megan",Commission,CM-1049,Kestrel Gas & Power Upfront,84.00
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1003,Northgate Energy Upfront,81.30
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 2/12,£15.14
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 2/24,31.86
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 2/24,8.78
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1024,Northgate Energy Upfront,£840.45
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1032,Northgate Energy Upfront,336.70
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1040,Northgate Energy Upfront,£536.80
+29/05/2026,CM001,"Okafor, Sam",Commission,CM-1042,Kestrel Gas & Power Upfront,144.33
+29/05/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 1/24,16.87
+30/06/2026,CM004,"Rahman, Aisha",Commission,CM-1041,Northgate Energy Upfront,313.60
+30/06/2026,CM004,"Rahman, Aisha",Commission,CM-1046,Kestrel Gas & Power Upfront,1.38
+30/06/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 2/12,£31.73
+30/06/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 2/36,10.40
+30/06/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 1/36,6.13
+30/06/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 1/36,23.22
+30/06/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 3/24,£30.84
+30/06/2026,CM006,"Evans, Chloe",Commission,CM-1047,Northgate Energy Upfront,£38.50
+30/06/2026,CM002,"Hart, Lucy",Commission,CM-1004,Brightwater Power Instalment 2/24,8.16
+30/06/2026,CM002,"Hart, Lucy",Commission,CM-1038,Brightwater Power Instalment 1/24,26.43
+30/06/2026,CM002,"Hart, Lucy",Commission,CM-1050,Northgate Energy Upfront,£269.50
+30/06/2026,CM002,"Hart, Lucy",Commission,CM-1053,Kestrel Gas & Power Upfront,107.25
+30/06/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 2/36,7.88
+30/06/2026,CM008,"Doyle, Megan",Commission,CM-1026,Northgate Energy Upfront,629.80
+30/06/2026,CM008,"Doyle, Megan",Commission,CM-1066,Kestrel Gas & Power Upfront,213.75
+30/06/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 3/12,£15.14
+30/06/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 3/24,31.86
+30/06/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 3/24,8.78
+30/06/2026,CM001,"Okafor, Sam",Commission,CM-1028,Kestrel Gas & Power Upfront,130.00
+30/06/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 2/24,16.87
+30/06/2026,CM003,"Baines, Tom",Commission,CM-1052,Northgate Energy Upfront,112.78
+30/06/2026,CM003,"Baines, Tom",Commission,CM-1063,Northgate Energy Upfront,162.40
+31/07/2026,CM004,"Rahman, Aisha",Commission,CM-1051,Kestrel Gas & Power Upfront,483.84
+31/07/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 1/12,19.70
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 3/12,38.07
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 3/36,12.48
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 2/36,7.35
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 2/36,27.86
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1060,Kestrel Gas & Power Upfront,193.20
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 1/12,17.85
+31/07/2026,CM005,"Kowalski, Ben",Commission,CM-1077,Kestrel Gas & Power Upfront,991.98
+31/07/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 4/24,37.00
+31/07/2026,CM006,"Evans, Chloe",Commission,CM-1064,Northgate Energy Upfront,532.38
+31/07/2026,CM002,"Hart, Lucy",Commission,CM-1004,Brightwater Power Instalment 3/24,9.79
+31/07/2026,CM002,"Hart, Lucy",Commission,CM-1027,Brightwater Power Instalment 1/36,14.18
+31/07/2026,CM002,"Hart, Lucy",Commission,CM-1038,Brightwater Power Instalment 2/24,31.71
+31/07/2026,CM002,"Hart, Lucy",Commission,CM-1072,Northgate Energy Upfront,564.48
+31/07/2026,CM002,"Hart, Lucy",Commission,CM-1091,Northgate Energy Upfront,453.60
+31/07/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 3/36,9.45
+31/07/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 1/12,25.58
+31/07/2026,CM008,"Doyle, Megan",Commission,CM-1056,Kestrel Gas & Power Upfront,"£1,131.30"
+31/07/2026,CM007,"Patel, Ryan",Commission,CM-1058,Northgate Energy Upfront,13.49
+31/07/2026,CM007,"Patel, Ryan",Commission,CM-1081,Kestrel Gas & Power Upfront,84.96
+31/07/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 4/12,18.17
+31/07/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 4/24,38.23
+31/07/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 4/24,10.53
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 3/24,20.24
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 1/24,0.26
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 1/12,£21.54
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 1/12,15.60
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1070,Kestrel Gas & Power Upfront,842.40
+31/07/2026,CM003,"Baines, Tom",Commission,CM-1086,Northgate Energy Upfront,566.58
+28/08/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 2/12,19.70
+28/08/2026,CM004,"Rahman, Aisha",Commission,CM-1069,Brightwater Power Instalment 1/24,10.13
+28/08/2026,CM004,"Rahman, Aisha",Commission,CM-1090,Brightwater Power Instalment 1/36,£8.97
+28/08/2026,CM004,"Rahman, Aisha",Commission,CM-1092,Kestrel Gas & Power Upfront,398.40
+28/08/2026,CM004,"Rahman, Aisha",Commission,CM-1094,Northgate Energy Upfront,366.96
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 4/12,38.07
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 4/36,12.48
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 3/36,£7.35
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 3/36,27.86
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 2/12,£17.85
+28/08/2026,CM005,"Kowalski, Ben",Commission,CM-1099,Northgate Energy Upfront,471.09
+28/08/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 5/24,£37.00
+28/08/2026,CM006,"Evans, Chloe",Commission,CM-1097,Northgate Energy Upfront,£66.72
+28/08/2026,CM002,"Hart, Lucy",Commission,CM-1004,Brightwater Power Instalment 4/24,£9.79
+28/08/2026,CM002,"Hart, Lucy",Commission,CM-1027,Brightwater Power Instalment 2/36,14.18
+28/08/2026,CM002,"Hart, Lucy",Commission,CM-1038,Brightwater Power Instalment 3/24,31.71
+28/08/2026,CM002,"Hart, Lucy",Commission,CM-1073,Brightwater Power Instalment 1/24,10.46
+28/08/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 4/36,£9.45
+28/08/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 2/12,£25.58
+28/08/2026,CM007,"Patel, Ryan",Commission,CM-1084,Brightwater Power Instalment 1/24,8.81
+28/08/2026,CM007,"Patel, Ryan",Commission,CM-1089,Kestrel Gas & Power Upfront,158.76
+28/08/2026,CM001,"Okafor, Sam",Comm Adj,,adj per PS email 14/08 - missing comm,250.00
+28/08/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 5/12,18.17
+28/08/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 5/24,38.23
+28/08/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 5/24,£10.53
+28/08/2026,CM001,"Okafor, Sam",Commission,CM-1082,Northgate Energy Upfront,986.88
+28/08/2026,CM001,"Okafor, Sam",Commission,CM-1087,Kestrel Gas & Power Upfront,£225.96
+28/08/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 4/24,20.24
+28/08/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 2/24,0.26
+28/08/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 2/12,21.54
+28/08/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 2/12,15.60
+28/08/2026,CM003,"Baines, Tom",Commission,CM-1080,Northgate Energy Upfront,151.29
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 3/12,19.70
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1068,Brightwater Power Instalment 1/24,31.08
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1069,Brightwater Power Instalment 2/24,10.13
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1090,Brightwater Power Instalment 2/36,8.97
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1100,Kestrel Gas & Power Upfront,£843.48
+30/09/2026,CM004,"Rahman, Aisha",Commission,CM-1105,Kestrel Gas & Power Upfront,1181.64
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 5/12,£38.07
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 5/36,12.48
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 4/36,7.35
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 4/36,27.86
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 3/12,17.85
+30/09/2026,CM005,"Kowalski, Ben",Commission,CM-1078,Kestrel Gas & Power Upfront,450.45
+30/09/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 6/24,37.00
+30/09/2026,CM006,"Evans, Chloe",Commission,CM-1079,Brightwater Power Instalment 1/24,25.53
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1004,Brightwater Power Instalment 5/24,9.79
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1027,Brightwater Power Instalment 3/36,14.18
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1038,Brightwater Power Instalment 4/24,31.71
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1059,Brightwater Power Instalment 1/24,1.37
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1073,Brightwater Power Instalment 2/24,10.46
+30/09/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1076,Brightwater Power Instalment 1/24,20.16
+30/09/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 5/36,9.45
+30/09/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 3/12,25.58
+30/09/2026,CM008,"Doyle, Megan",Commission,CM-1057,Brightwater Power Instalment 1/24,£32.18
+30/09/2026,CM008,"Doyle, Megan",Commission,CM-1098,Brightwater Power Instalment 1/12,£33.92
+30/09/2026,CM007,"Patel, Ryan",Commission,CM-1083,Kestrel Gas & Power Upfront,£157.68
+30/09/2026,CM007,"Patel, Ryan",Commission,CM-1084,Brightwater Power Instalment 2/24,8.81
+30/09/2026,CM007,"Patel, Ryan",Commission,CM-1096,Brightwater Power Instalment 1/24,27.55
+30/09/2026,CM007,"Patel, Ryan",Commission,CM-1101,Northgate Energy Upfront,322.56
+30/09/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 6/12,18.17
+30/09/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 6/24,38.23
+30/09/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 6/24,10.53
+30/09/2026,CM001,"Okafor, Sam",Commission,CM-1067,Brightwater Power Instalment 1/36,28.92
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 5/24,£20.24
+30/09/2026,CM003,"Baines, Tom",Commission REV,CM-1025,REVERSAL - Brightwater Power Instalment 5/24,-20.24
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 5/24 (re-issued),£20.24
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 3/24,£0.26
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 3/12,21.54
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 3/12,15.60
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1088,Northgate Energy Upfront,£93.15
+30/09/2026,CM003,"Baines, Tom",Commission,CM-1108,Northgate Energy Upfront,337.44
+30/10/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 4/12,19.70
+30/10/2026,CM004,"Rahman, Aisha",Commission,CM-1068,Brightwater Power Instalment 2/24,31.08
+30/10/2026,CM004,"Rahman, Aisha",Commission,CM-1069,Brightwater Power Instalment 3/24,10.13
+30/10/2026,CM004,"Rahman, Aisha",Commission,CM-1090,Brightwater Power Instalment 3/36,8.97
+30/10/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 6/12,38.07
+30/10/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 6/36,12.48
+30/10/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 5/36,7.35
+30/10/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 5/36,27.86
+30/10/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 4/12,17.85
+30/10/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 7/24,37.00
+30/10/2026,CM006,"Evans, Chloe",Commission,CM-1079,Brightwater Power Instalment 2/24,25.53
+30/10/2026,CM006,"Evans, Chloe",Commission,CM-1102,Kestrel Gas & Power Upfront,709.32
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1004,Brightwater Power Instalment 6/24,£9.79
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1027,Brightwater Power Instalment 4/36,14.18
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1038,Brightwater Power Instalment 5/24,£31.71
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1059,Brightwater Power Instalment 2/24,1.37
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1073,Brightwater Power Instalment 3/24,10.46
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1076,Brightwater Power Instalment 2/24,20.16
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1107,Northgate Energy Upfront,75.60
+30/10/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1120,Kestrel Gas & Power Upfront,291.60
+30/10/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 6/36,9.45
+30/10/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 4/12,25.58
+30/10/2026,CM008,"Doyle, Megan",Commission,CM-1057,Brightwater Power Instalment 2/24,32.18
+30/10/2026,CM008,"Doyle, Megan",Commission,CM-1098,Brightwater Power Instalment 2/12,33.92
+30/10/2026,CM007,"Patel, Ryan",Comm Adj,,overpayment recovered per PS,-40.00
+30/10/2026,CM007,"Patel, Ryan",Commission,CM-1071,Brightwater Power Instalment 1/24,21.73
+30/10/2026,CM007,"Patel, Ryan",Commission,CM-1084,Brightwater Power Instalment 3/24,8.81
+30/10/2026,CM007,"Patel, Ryan",Commission,CM-1096,Brightwater Power Instalment 2/24,27.55
+30/10/2026,CM007,"Patel, Ryan",Commission,CM-1111,Brightwater Power Instalment 1/12,43.56
+30/10/2026,CM007,"Patel, Ryan",Commission,CM-1118,Northgate Energy Upfront,£215.10
+30/10/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 7/12,£18.17
+30/10/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 7/24,38.23
+30/10/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 7/24,10.53
+30/10/2026,CM001,"Okafor, Sam",Commission,CM-1067,Brightwater Power Instalment 2/36,£28.92
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 6/24,20.24
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 4/24,0.26
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 4/12,21.54
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 4/12,£15.60
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1106,Brightwater Power Instalment 1/24,7.65
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1109,Brightwater Power Instalment 1/36,51.84
+30/10/2026,CM003,"Baines, Tom",Commission,CM-1125,Kestrel Gas & Power Upfront,£894.72
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 5/12,19.70
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1068,Brightwater Power Instalment 3/24,£31.08
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1069,Brightwater Power Instalment 4/24,£10.13
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1090,Brightwater Power Instalment 4/36,8.97
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1115,Brightwater Power Instalment 1/12,37.65
+30/11/2026,CM004,"Rahman, Aisha",Commission,CM-1131,Brightwater Power Instalment 1/24,16.05
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 7/12,38.07
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 7/36,12.48
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 6/36,£7.35
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 6/36,27.86
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 5/12,17.85
+30/11/2026,CM005,"Kowalski, Ben",Commission,CM-1117,Brightwater Power Instalment 1/24,18.76
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 8/24,37.00
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1079,Brightwater Power Instalment 3/24,£25.53
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1104,Brightwater Power Instalment 1/12,£6.66
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1112,Northgate Energy Upfront,134.94
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1116,Northgate Energy Upfront,£717.12
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1122,Northgate Energy Upfront,1065.36
+30/11/2026,CM006,"Evans, Chloe",Commission,CM-1138,Northgate Energy Upfront,1647.36
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1004,Brightwater Power Instalment 7/24,9.79
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1027,Brightwater Power Instalment 5/36,£14.18
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1038,Brightwater Power Instalment 6/24,31.71
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1059,Brightwater Power Instalment 3/24,£1.37
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1073,Brightwater Power Instalment 4/24,10.46
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1076,Brightwater Power Instalment 3/24,£20.16
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1095,Brightwater Power Instalment 1/24,17.95
+30/11/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1126,Brightwater Power Instalment 1/12,£46.20
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 7/36,9.45
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 5/12,25.58
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1057,Brightwater Power Instalment 3/24,32.18
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1098,Brightwater Power Instalment 3/12,33.92
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1110,Kestrel Gas & Power Upfront,"£1,034.58"
+30/11/2026,CM008,"Doyle, Megan",Commission,CM-1132,Kestrel Gas & Power Upfront,£636.48
+30/11/2026,CM007,"Patel, Ryan",Commission,CM-1071,Brightwater Power Instalment 2/24,£21.73
+30/11/2026,CM007,"Patel, Ryan",Commission,CM-1084,Brightwater Power Instalment 4/24,8.81
+30/11/2026,CM007,"Patel, Ryan",Commission,CM-1096,Brightwater Power Instalment 3/24,£27.55
+30/11/2026,CM007,"Patel, Ryan",Commission,CM-1111,Brightwater Power Instalment 2/12,£43.56
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 8/12,18.17
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 8/24,£38.23
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 8/24,10.53
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1067,Brightwater Power Instalment 3/36,28.92
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1124,Kestrel Gas & Power Upfront,£300.96
+30/11/2026,CM001,"Okafor, Sam",Commission,CM-1146,Kestrel Gas & Power Upfront,322.50
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 7/24,£20.24
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 5/24,0.26
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 5/12,21.54
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 5/12,15.60
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1106,Brightwater Power Instalment 2/24,£7.65
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1109,Brightwater Power Instalment 2/36,51.84
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1123,Northgate Energy Upfront,488.52
+30/11/2026,CM003,"Baines, Tom",Commission,CM-1130,Brightwater Power Instalment 1/36,£16.17
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1062,Brightwater Power Instalment 6/12,19.70
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1068,Brightwater Power Instalment 4/24,31.08
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1069,Brightwater Power Instalment 5/24,10.13
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1090,Brightwater Power Instalment 5/36,8.97
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1115,Brightwater Power Instalment 2/12,37.65
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1131,Brightwater Power Instalment 2/24,16.05
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1137,Brightwater Power Instalment 1/24,14.25
+31/12/2026,CM004,"Rahman, Aisha",Commission,CM-1148,Kestrel Gas & Power Upfront,581.49
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1017,Brightwater Power Instalment 8/12,38.07
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1019,Brightwater Power Instalment 8/36,12.48
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1037,Brightwater Power Instalment 7/36,7.35
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1045,Brightwater Power Instalment 7/36,27.86
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1065,Brightwater Power Instalment 6/12,£17.85
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1117,Brightwater Power Instalment 2/24,18.76
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1144,Northgate Energy Upfront,452.16
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1150,Kestrel Gas & Power Upfront,380.76
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1157,Northgate Energy Upfront,221.34
+31/12/2026,CM005,"Kowalski, Ben",Commission,CM-1169,Kestrel Gas & Power Upfront,103.32
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1001,Brightwater Power Instalment 9/24,£37.00
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1079,Brightwater Power Instalment 4/24,£25.53
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1104,Brightwater Power Instalment 2/12,£6.66
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1114,Northgate Energy Upfront,"£1,659.42"
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1119,Kestrel Gas & Power Upfront,£441.09
+31/12/2026,CM006,"Evans, Chloe",Commission,CM-1140,Northgate Energy Upfront,229.32
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1004,Brightwater Power Instalment 8/24,9.79
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1027,Brightwater Power Instalment 6/36,14.18
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1038,Brightwater Power Instalment 7/24,31.71
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1059,Brightwater Power Instalment 4/24,1.37
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1073,Brightwater Power Instalment 5/24,10.46
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1076,Brightwater Power Instalment 4/24,£20.16
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1095,Brightwater Power Instalment 2/24,17.95
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1126,Brightwater Power Instalment 2/12,46.20
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1142,Northgate Energy Upfront,£154.38
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1145,Kestrel Gas & Power Upfront,£200.88
+31/12/2026,CM002,"Hart-Mensah, Lucy",Commission,CM-1149,Kestrel Gas & Power Upfront,572.28
+31/12/2026,CM008,"Doyle, Megan",Commission,CM-1013,Brightwater Power Instalment 8/36,9.45
+31/12/2026,CM008,"Doyle, Megan",Commission,CM-1055,Brightwater Power Instalment 6/12,25.58
+31/12/2026,CM008,"Doyle, Megan",Commission,CM-1057,Brightwater Power Instalment 4/24,32.18
+31/12/2026,CM008,"Doyle, Megan",Commission,CM-1098,Brightwater Power Instalment 4/12,33.92
+31/12/2026,CM007,"Patel, Ryan",Commission,CM-1071,Brightwater Power Instalment 3/24,21.73
+31/12/2026,CM007,"Patel, Ryan",Commission,CM-1084,Brightwater Power Instalment 5/24,8.81
+31/12/2026,CM007,"Patel, Ryan",Commission,CM-1096,Brightwater Power Instalment 4/24,£27.55
+31/12/2026,CM007,"Patel, Ryan",Commission,CM-1111,Brightwater Power Instalment 3/12,£43.56
+31/12/2026,CM007,"Patel, Ryan",Commission,CM-1153,Kestrel Gas & Power Upfront,976.50
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1010,Brightwater Power Instalment 9/12,18.17
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1011,Brightwater Power Instalment 9/24,£38.23
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1018,Brightwater Power Instalment 9/24,10.53
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1067,Brightwater Power Instalment 4/36,28.92
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1128,Brightwater Power Instalment 1/36,£21.68
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1135,Northgate Energy Upfront,1896.30
+31/12/2026,CM001,"Okafor, Sam",Commission,CM-1152,Northgate Energy Upfront,424.32
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1025,Brightwater Power Instalment 8/24,20.24
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1035,Brightwater Power Instalment 6/24,£0.26
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1036,Brightwater Power Instalment 6/12,21.54
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1039,Brightwater Power Instalment 6/12,15.60
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1106,Brightwater Power Instalment 3/24,£7.65
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1109,Brightwater Power Instalment 3/36,51.84
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1130,Brightwater Power Instalment 2/36,16.17
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1134,Kestrel Gas & Power Upfront,60.63
+31/12/2026,CM003,"Baines, Tom",Commission,CM-1167,Kestrel Gas & Power Upfront,125.46

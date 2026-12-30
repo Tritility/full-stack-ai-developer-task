@@ -1,0 +1,18 @@
+Microsoft Teams chat export
+Chat: Commission problem
+Members: Dan Cole (Sales Director), Priya Shah (Finance Manager), Lucy Hart-Mensah (Sales)
+Exported: 23/12/2026
+
+[23/12/2026 08:52] Dan Cole: Seen Sam's email? He's furious. Third time he's raised it.
+[23/12/2026 08:55] Priya Shah: Yes. I'll look at it but his maths is wrong, he's counting money the suppliers haven't paid us yet. Some of those contracts pay monthly for 3 years.
+[23/12/2026 08:57] Dan Cole: Some of it maybe. But nearly half his deals have no payments at all against them. That's not timing.
+[23/12/2026 09:03] Priya Shah: The system pays whatever has a payment schedule. If deals have no schedule then something's gone wrong when they were entered. Not a finance problem.
+[23/12/2026 09:04] Dan Cole: He enters them the same way everyone does
+[23/12/2026 09:20] Priya Shah: Also Kestrel's statement only comes as a scan. I key it in by hand and one of the lines is unreadable this year. I've asked them for a clean copy.
+[23/12/2026 09:31] Lucy Hart-Mensah: while you're looking, the Ashby Bistro meter I signed in March, Sam signed it again in May. Who gets that one?
+[23/12/2026 09:35] Dan Cole: Look, I don't want to lose Sam over this. He's our best seller by a mile. Whatever we build, make sure Sam's figure comes out right.
+[23/12/2026 09:38] Priya Shah: It needs to come out right for everyone Dan, not just Sam.
+[23/12/2026 09:40] Dan Cole: Agreed, agreed. I've asked for someone to build us a proper tool. I want every rep to be able to see their own statement, and it should just email them at month end.
+[23/12/2026 09:41] Priya Shah: Not before I've checked the figures it won't.
+[23/12/2026 09:44] Dan Cole: Fine. Can we also find out if anyone's been overpaid while we're at it? Feels like we should know.
+[23/12/2026 09:45] Priya Shah: Agreed. I'll be off from tomorrow until the 4th.
